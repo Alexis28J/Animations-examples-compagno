@@ -1,0 +1,1 @@
+Pagina 2 della lezione del 15.10.2025 ma modificato un po' da un compagno.
